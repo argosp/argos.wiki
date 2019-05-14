@@ -37,8 +37,8 @@ The output of each layer should be supplied with docker or other system
 that will allow fast install on a server.
 
 ### Components
-1.Real time layer (RTL)
-1.1. General 
+1. Real time layer (RTL)
+1. General 
 
 This layer is implemented with Thingsboard. Each device holds a list of
 attributes (key-value pairs) and telemetry data (key value pair with a timestamp). Assets represent a logical group of devices (or other assests) and
