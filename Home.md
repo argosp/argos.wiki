@@ -7,10 +7,10 @@ the deployment of the devices in the field might change between two different
 trials. The Thingsboard system keeps track of attributes (a key value pair
 ) and telemetry (key-value pair with a timestamp). Therefore the system
 should manage the trials and the trial-related attributes. Before each trial,
-the system should load the trial related attributes to the system.
+the system should load the trial related attributes to the system.   
 The system will define the devices and their deployemnt in the field. The
 devices will display the real time data (dashboard) and keep data in the
-database.
+database.   
 Figure 1 shows the main components of the system. The sensors/actuators
 are places in the field and responsible for collecting the data and sending it to
 the real-time management component. This component is not in the scope
