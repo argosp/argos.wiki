@@ -37,14 +37,14 @@ The output of each layer should be supplied with docker or other system
 that will allow fast install on a server.
 
 ### Components
-2.1 Real time layer (RTL)
-2.1.1 General
+2.  Real time layer (RTL)
+2.1.  General
 This layer is implemented with Thingsboard. Each device holds a list of
 attributes (key-value pairs) and telemetry data (key value pair with a timestamp). Assets represent a logical group of devices (or other assests) and
 can hold attributes. Dashboards are represented as a list of widgets. The
 widgets are implemented in javascript/angular and exposes interfaces to the
 datasources, alarms and dashboard state. Thingsboard provides REST interfrace to define the different component of the system.
-2.1.2 Tasks
+2.1 Tasks
 The tasks for this component are:
 Polygon displaying widget Update the map (image) widget to display
 GeoJSON. The schema should get as input the names of the layers.
