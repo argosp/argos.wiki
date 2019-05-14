@@ -18,7 +18,7 @@ are places in the field and responsible for collecting the data and sending it t
 the real-time management component. This component is not in the scope
 of the current system.
 
-
+![](https://user-images.githubusercontent.com/245027/57731606-b5010300-76a3-11e9-9a52-b8430c44df8d.png)
 Figure 1: Components of the Trial management system
 
 The real-time layer manages the persistancy to the disk, alarms, real
