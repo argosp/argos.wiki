@@ -1,7 +1,7 @@
 ## Aragoss - Open Source Field experiment management system
 
 ### Introduction
-This system aims to assist the design, conduct and analyze field experiments.
+This system aims to assist the design, conduct and analyze field experiments.   
 Each experiment consist of several trials. The attributes of the trials and
 the deployment of the devices in the field might change between two different
 trials. The Thingsboard system keeps track of attributes (a key value pair
