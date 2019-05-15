@@ -21,6 +21,9 @@ of the current system.
 ![](https://user-images.githubusercontent.com/245027/57731606-b5010300-76a3-11e9-9a52-b8430c44df8d.png)
 Figure 1: Components of the Trial management system
 
+
+
+
 The real-time layer manages the persistancy to the disk, alarms, real
 time display (dashboard), device attributes necessary for the display and
 persistancy to the disk.
@@ -35,6 +38,8 @@ We now describe the details of each layer and the tasks for each layer.
 The stages to implement are detailed in different stages.
 The output of each layer should be supplied with docker or other system
 that will allow fast install on a server.
+
+## [Data Model]
 
 ### Components
 1. Real time layer (RTL)
