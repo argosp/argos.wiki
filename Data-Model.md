@@ -1,4 +1,4 @@
-## 
+## Assets - Devices
 ```
 asset {
   id:
@@ -11,6 +11,9 @@ asset {
     }
   }
 }
+```
+
+## Experiment - Trials
 ```
 experiment {
   id:
