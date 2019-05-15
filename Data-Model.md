@@ -5,5 +5,5 @@ asset
 
 experiment
   |
-  trial
+  trials
 ```
