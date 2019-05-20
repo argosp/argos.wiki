@@ -1,34 +1,53 @@
-## Aragoss - Open Source Field experiment management system
+## Argos - Open Source experiment management system
 
 ### Introduction
-This system aims to assist the design, conduct and analyze field experiments.   
-Each experiment consist of several trials. The attributes of the trials and
-the deployment of the devices in the field might change between two different
-trials. The Thingsboard system keeps track of attributes (a key value pair
-) and telemetry (key-value pair with a timestamp). Therefore the system
+
+A field experiment is conducted to investigate a phenomena 
+and comprises several trials that aim to investigate certain aspects of it.
+
+Each trial comprises one or more devices that represent sensors or actuators that are deployed in the field. 
+Hence, the location of the devices is usually trial dependent. 
+The sensors measure the relevant quantities (such as concentration or velocity), while the actuators 
+perform actions (such as initiating release of material).
+To simplify the management of the devices, they are grouped into logical hierarchy. 
+The logical groups are called assets.
+
+Generally, the life cycle of an experiment has 3 stages: design, execution and analysis.
+
+In the design stage the trials are defined by stating the attributes that 
+characterize each trial. 
+
+
+properties of the different trials are determined, then the 
+
+
+This system aims to assist to the design and setup of the trials, 
+keep track on their execution and to analyze them. 
+
+### Design overview 
+
+Figure 1 shows the main components of the experiment management system. 
+
+![](https://user-images.githubusercontent.com/245027/57731606-b5010300-76a3-11e9-9a52-b8430c44df8d.png)
+Figure 1: Components of the experiment management system
+
+The devices (sensors/actuators) are located in the 
+field and responsible for collecting the data and sending it to
+the real-time layer. 
+
+The real-time layer (RTL) collects the data, saves it to a persistent storage device (usually through a database), real time display of the data (dashboard), alarms (to nofity on extreme events) and forward the data to other applications if necessary. In this project we use the Thingsboard project as our RTL. 
+The Thingsboard system keeps track of attributes (a key value pair) 
+and telemetry (key-value pair with a timestamp). Therefore the field management system
 should manage the trials and the trial-related attributes. Before each trial,
 the system should load the trial related attributes to the system.   
 
-The system will define the devices and their deployemnt in the field. The
-devices will display the real time data (dashboard) and keep data in the
-database.   
-
-Figure 1 shows the main components of the system. The sensors/actuators
-are places in the field and responsible for collecting the data and sending it to
-the real-time management component. This component is not in the scope
-of the current system.
-
-![](https://user-images.githubusercontent.com/245027/57731606-b5010300-76a3-11e9-9a52-b8430c44df8d.png)
-Figure 1: Components of the Trial management system
+In the current design, the RTL manages the current active trial. 
+The setup of the other trials (pending or completed trials) is managed in the Entity management layer (EML). 
+The EML holds the properties of the trials and the layout of the devices in the field as well as 
+other trial-dependent properties. 
 
 
 
-
-The real-time layer manages the persistancy to the disk, alarms, real
-time display (dashboard), device attributes necessary for the display and
-persistancy to the disk.
-The device management layer holds the attributes of the devices and
-assests, and provides an api to handle the real-time layer.
 The UI layer provides a web based interfaces to define new devices, set
 their positions (deploy on the map), setup the trial layer attributes. This
 layer should also provide a python API to get the list of devices and trials
@@ -40,6 +59,20 @@ The output of each layer should be supplied with docker or other system
 that will allow fast install on a server.
 
 ## [[Data Model]]
+
+## details 
+A trial is defined by a set of properties and a list of devices. 
+The properties of a trial include (at least):
+* id
+* start 
+* end 
+
+Each trial also includes other properties that are determined during the design of the experiment (and sometimes during its execution). 
+
+Each trial also comprises a list of devices that are grouped in 
+a hierarchy of logical groups (called assets).  
+The hierarchy and the physical layout of the devices in the field is trial-dependent. 
+
 
 ### Components
 1. Real time layer (RTL)
