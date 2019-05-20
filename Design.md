@@ -27,9 +27,9 @@ and the data.
 
 ## User Interface (UI)
 The UI layer provides a web based interfaces to perform the following tasks
-* **[Device and groups (assets)][Devices]**: Define the devices and assets.
-* **[Trial definition][Trial definition]**: Define trial properties (metadata). 
-* **[Trial Management][Trial Management]**: Define trials (values of properties) and set the state of the 
+* **Device and groups (assets)**: Define the devices and assets.
+* **Trial definition**: Define trial properties (metadata). 
+* **Trial Management**: Define trials (values of properties) and set the state of the 
                         trial (setup, execution and complete). 
                          
 
