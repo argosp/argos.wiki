@@ -29,4 +29,31 @@ and the data.
 The UI layer provides a web based interfaces to define new devices, set
 their positions (deploy on the map), setup the trial layer attributes. 
 
+### Trial definition
+A UI to define the trials and its properties and trial-depedendent properties
+of devices and assets in addition to the location. 
 
+Note that all the trial-depedendent properties should have a design 
+and implementation (execution) phase. During the execution of the trial, 
+the properties could change. 
+
+The primary components of this layer are: 
+
+* UI to define the properties of trials. 
+* UI to set the trial-dependent properties of the devices. 
+  
+       Setup the location of assets will be refred to the devices and assets that it contains. 
+  
+       Location is always a trial-dependent properties.
+       The location can be either related to a map or related to an image (in which case a scale 
+       and base coordinates are required. 
+       
+       When the map is image based, the location should be relative (0..1) in each axis. 
+       However, setting the devices is usually done in the real coordinates (either in meters or in utm). 
+       So when the location is an image type, we need two sets of locations: real and relative. 
+	
+       The component to setup devices on map/image should be able to export to QGIS. 
+       And allow annotations of text, arcs and distance from specific points. 
+       Also setup devices along arcs or lines (at equidistance or pre sepecified distances). 
+ 
+ 
