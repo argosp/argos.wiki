@@ -1,6 +1,4 @@
-# Argos - Open Source experiment management system
-
-## Introduction
+ 
 
 A field experiment is conducted to investigate a phenomena 
 and comprises several trials that aim to investigate certain aspects of it.
@@ -13,30 +11,23 @@ To simplify the management of the devices, they are grouped into logical hierarc
 The logical groups are called assets.
 
 Generally, the life cycle of an experiment has 4 stages: 
-1. Design 
-2. Trial setup
-3. Trial execution 
-4. Analysis
-
-### Design
+1. **Design**:
 During the design stage the trials are first defined by stating the attributes that 
 characterize each trial, and then by assigning the values of the different attributes to each trial. 
 Finally, the physical deployment of the different devices is determined. 
 
-### Trial setup
+2. **Trial setup**:
 The setup stage takes place before each trial is executed. During this stage 
 the the devices are deployed in the field. It is important to note that the 
 deployment might be different than the design due to constrained that were not known during the design stage. 
 
-### Trial execution
+3. **Trial execution** :
 During the execution ofDuring this stage changes to the 
  the trial, the measurements from the devices are recorded. 
 Some predefined reports are generated during this stage.
 
-### Analysis 
+4. **Analysis**:
 In this stage the data is analyzed and reports are generated. 
-properties of the different trials are determined, then the 
-
 
 This system aims to assist to the design and setup of the trials, 
 keep track on their execution and to analyze them. 
