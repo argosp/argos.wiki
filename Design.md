@@ -3,11 +3,15 @@ Figure 1 shows the main components of the experiment management system.
 ![](https://user-images.githubusercontent.com/245027/57731606-b5010300-76a3-11e9-9a52-b8430c44df8d.png)
 Figure 1: Components of the experiment management system
 
-The devices (sensors/actuators) are located in the 
+## sensors/actuators
+The sensors and actuators (devices) are located in the 
 field and responsible for collecting the data and sending it to
 the real-time layer. 
 
-The real-time layer (RTL) collects the data, saves it to a persistent storage device (usually through a database), real time display of the data (dashboard), alarms (to nofity on extreme events) and forward the data to other applications if necessary. In this project we use the Thingsboard project as our RTL. 
+## Real-time layer (RTL)
+The real-time layer (RTL) collects the data, saves it to a persistent storage device (usually through a database), real time display of the data (dashboard), alarms (to nofity on extreme events) and forward the data to other applications if necessary. 
+
+In this project we use the [Thingsboard](https://www.thingsboard.io)  project as the RTL. 
 The Thingsboard system keeps track of attributes (a key value pair) 
 and telemetry (key-value pair with a timestamp). Therefore the field management system
 should manage the trials and the trial-related attributes. Before each trial,
