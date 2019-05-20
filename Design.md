@@ -29,13 +29,4 @@ and the data.
 The UI layer provides a web based interfaces to define new devices, set
 their positions (deploy on the map), setup the trial layer attributes. 
 
-We now describe the details of each layer and the tasks for each layer.
 
-The stages to implement are detailed in different stages.
-The output of each layer should be supplied with docker or other system
-that will allow fast install on a server.
-
-
-Therefore the field management system
-should manage the trials and the trial-related attributes. Before each trial,
-the system should load the trial related attributes to the system.   
