@@ -26,8 +26,14 @@ This layer should also provide a python API to get the list of devices and trial
 and the data.
 
 ## User Interface (UI)
-The UI layer provides a web based interfaces to define new devices, set
-their positions (deploy on the map), setup the trial layer attributes. 
+The UI layer provides a web based interfaces to perform the following tasks
+* **[Device and groups (assets)][Devices]**: Define the devices and assets.
+* **[Trial definition][Trial definition]**: Define trial properties (metadata). 
+* **[Trial Management][Trial Management]**: Define trials (values of properties) and set the state of the 
+                        trial (setup, execution and complete). 
+                         
+
+### Device and groups (assets)
 
 ### Trial definition
 A UI to define the trials and its properties and trial-depedendent properties
@@ -39,7 +45,8 @@ the properties could change.
 
 The primary components of this layer are: 
 
-* UI to define the properties of trials. 
+* Define the properties of trials. 
+
 * UI to set the trial-dependent properties of the devices. 
   
        Setup the location of assets will be refred to the devices and assets that it contains. 
@@ -56,4 +63,4 @@ The primary components of this layer are:
        And allow annotations of text, arcs and distance from specific points. 
        Also setup devices along arcs or lines (at equidistance or pre sepecified distances). 
  
- 
+ ### Trial Management
