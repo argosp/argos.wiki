@@ -4,8 +4,8 @@
  [[Argos]]:  "An open Source experiment management system"
 * High level [[Design]]
 * Technology
-** Real Time Layer - thingsboard
-** ETL - xx
+  * Real Time Layer - thingsboard
+  * ETL - xx
 
 
 
