@@ -3,6 +3,9 @@
 * Overview and general motivation of the project are in:   
  [[Argos]]:  "An open Source experiment management system"
 * High level [[Design]]
+* Technology
+** Real Time Layer - thingsboard
+** ETL - 
 
 
 
