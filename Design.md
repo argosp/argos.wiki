@@ -33,9 +33,14 @@ The UI layer provides a web based interfaces to perform the following tasks
                         trial (setup, execution and complete). 
                          
 
-### Device and groups (assets)
+### UI component for Device and groups (assets)
 
-### Trial definition
+A UI for defining new devices and assets. 
+
+The primary functions of this component : 
+
+
+### UI component for Trial definition
 A UI to define the trials and its properties and trial-depedendent properties
 of devices and assets in addition to the location. 
 
@@ -63,4 +68,4 @@ The primary components of this layer are:
        And allow annotations of text, arcs and distance from specific points. 
        Also setup devices along arcs or lines (at equidistance or pre sepecified distances). 
  
- ### Trial Management
+ ### UI component  for Trial Management
