@@ -26,12 +26,20 @@ This layer should also provide a python API to get the list of devices and trial
 and the data.
 
 ## User Interface (UI)
+
 The UI layer provides a web based interfaces to perform the following tasks
+* **Experiment **: Define a new experiment. 
 * **Device and groups (assets)**: Define the devices and assets.
 * **Trial definition**: Define trial properties (metadata). 
 * **Trial Management**: Define trials (values of properties) and set the state of the 
                         trial (setup, execution and complete). 
                          
+### Experiment
+
+A UI for the definition of a new experiment.  
+
+Define a new experiment and the definition of the 
+account and password for the Tenant. 
 
 ### UI component for Device and groups (assets)
 
@@ -39,6 +47,13 @@ A UI for defining new devices and assets.
 
 The primary functions of this component : 
 
+* Add new one or more device. 
+  * If multiple devices are deed, it should be possible to 
+    set the initial ID.
+  * Set a list of names to add calculated devices. These will be 
+    appended to the device name 
+* Add new one or more assets.
+ 
 
 ### UI component for Trial definition
 A UI to define the trials and its properties and trial-depedendent properties
