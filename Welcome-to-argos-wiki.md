@@ -5,7 +5,9 @@
 * High level [[Design]]
 * Technology
   * Real Time Layer - thingsboard
-  * ETL - xx
+  * Entity Managemeny Layer - Root 
+  * UI - TBD 
+  * python API
 
 
 
