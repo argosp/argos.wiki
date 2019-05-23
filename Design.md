@@ -34,7 +34,7 @@ The UI layer provides a web based interfaces to perform the following tasks
 * **Trial Management**: Define trials (values of properties) and set the state of the 
                         trial (setup, execution and complete). 
                          
-### Experiment
+### UI component for Experiment management
 
 A UI for the definition of a new experiment.  
 
