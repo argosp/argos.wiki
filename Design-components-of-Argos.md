@@ -35,8 +35,7 @@ The UI layer provides a web based interfaces to perform the following tasks
                         trial (setup, execution and complete). 
                          
 ### UI component for Experiment management
-
-A UI for the definition of a new experiment.  
+_Overview:_ A UI for the definition of a new experiment.  
 
 Define a new experiment and the definition of the 
 account and password for the Tenant. 
@@ -53,10 +52,9 @@ The primary functions of this component :
   * Set a list of names to add calculated devices. These will be 
     appended to the device name 
 * Add new one or more assets.
- 
 
 ### UI component for Trial definition
-A UI to define the trials and its properties and trial-depedendent properties
+A UI to define the trials and its properties and trial-dependent properties
 of devices and assets in addition to the location. 
 
 Note that all the trial-depedendent properties should have a design 
