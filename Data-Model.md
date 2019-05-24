@@ -1,15 +1,38 @@
-## Assets - Devices
+## Devices 
+```
+device:{
+      name:
+      type: 
+      properties: {  
+            <property name>:<value>
+      }        
+}
+```
+## Assets
 ```
 asset {
-  id:
   name:
-  devices:{
-    device:{
-      name:
-      id:
-      location:
-    }
+  type: 
+  contains:[
+      device|asset
+  ]
+  properties : {
+       <property name>:<value>
   }
+}
+```
+```
+## Trial 
+trial {
+   name: 
+   begin: 
+   end:
+   entities: [
+           name: <device or asset name>
+           properties : {
+                 <property name>:<value>
+           }
+    ]     
 }
 ```
 
@@ -18,9 +41,10 @@ asset {
 experiment {
   id:
   name:
-  trials:{
+  begin: 
+  end: 
+  trialSet:{
+      name: [ <trial> ] 
   }
 }
-  |
-  trials
 ```
