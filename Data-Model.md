@@ -36,7 +36,7 @@ trial {
 }
 ```
 
-## Experiment - Trials
+## Experiment
 ```
 experiment {
   id:
