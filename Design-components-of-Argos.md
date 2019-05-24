@@ -28,7 +28,7 @@ and the data.
 ## User Interface (UI)
 
 The UI layer provides a web based interfaces to perform the following tasks
-* **Experiment **: Define a new experiment. 
+* **Experiment**: Define a new experiment. 
 * **Device and groups (assets)**: Define the devices and assets.
 * **Trial definition**: Define trial properties (metadata). 
 * **Trial Management**: Define trials (values of properties) and set the state of the 
