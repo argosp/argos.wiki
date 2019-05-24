@@ -76,7 +76,7 @@ _primary functions_:
   * Edit an existing trial. 
   * Clone an existing trial. 
 
-_Data model_: The data model is [[]]  
+_Data model_: The data model is [[Design components]]  
  
 ### UI component  for Trial Management
 _Overview:_ Manage the execution of a trial  
