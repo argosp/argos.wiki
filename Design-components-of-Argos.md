@@ -37,15 +37,13 @@ The UI layer provides a web based interfaces to perform the following tasks
 ### UI component for Experiment management
 _Overview:_ A UI for the definition of a new experiment.  
 
-Define a new experiment and the definition of the 
+_primary functions_: Define a new experiment and the definition of the 
 account and password for the Tenant. 
 
 ### UI component for Device and groups (assets)
+_Overview:_ Define devices and assets for the experiment. 
 
-A UI for defining new devices and assets. 
-
-The primary functions of this component : 
-
+_primary functions_: 
 * Add new one or more device. 
   * If multiple devices are deed, it should be possible to 
     set the initial ID.
@@ -54,6 +52,17 @@ The primary functions of this component :
 * Add new one or more assets.
 
 ### UI component for Trial definition
+_Overview:_ Define the trials. 
+
+_primary functions_: 
+
+* Define a trial set. 
+  Each trial set is characterized by: 
+  *  A list of properties.  
+    1. A number (integer, float or limited within range). 
+    2. A string (free text or from a list). 
+    
+
 A UI to define the trials and its properties and trial-dependent properties
 of devices and assets in addition to the location. 
 
