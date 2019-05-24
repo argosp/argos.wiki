@@ -1,7 +1,7 @@
 ## Welcome to Argos
 
 * Overview and general motivation of the project are in:   
- [[Argos]]:  "An open Source experiment management system"
+ [[An Overview of Argos]]:  "An open Source experiment management system"
 * High level [[Design components of Argos]]
 * Technology
   * Real Time Layer - thingsboard
