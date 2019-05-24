@@ -75,11 +75,14 @@ _primary functions_:
          3. Export to QGIS. 
   * Edit an existing trial. 
   * Clone an existing trial. 
+
+_Data model_: The data model is [[]]  
  
 ### UI component  for Trial Management
 _Overview:_ Manage the execution of a trial  
 
 _primary functions_: 
+* Load the device/assets attributes to the RTL. 
 
   
 
