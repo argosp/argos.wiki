@@ -1,5 +1,3 @@
-The stages are: 
-
 1. Building a basic Entity management layer (EML):
 
     The EML exposes an interface (graphQL or REST) and 
@@ -31,6 +29,15 @@ The stages are:
                     The type is string.  'Contained' 
         * Define attributes for device/assets in the trial.  
                  - Allow recursive setting of attributes in contained devices. 
+
+2. Basic UI:
+    1. Define Experiment, TrialSet, Trials, Devices and Assets. 
+    2. Define a UI to place the devices on the map (or image). 
+
+3. Build python interface to get the Experiment, TrialSet, Trials, Devices and Assets
+   from the EML. 
+   
+   
        
                 
         
