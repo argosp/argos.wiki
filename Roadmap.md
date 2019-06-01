@@ -29,6 +29,9 @@
                     The type is string.  'Contained' 
         * Define attributes for device/assets in the trial.  
                  - Allow recursive setting of attributes in contained devices. 
+    6. Load a trial to Thingsboard: 
+        * Set attributes and relations of the trials, devices and assets 
+          of the trial
 
 2. Basic UI:
     1. Define Experiment, TrialSet, Trials, Devices and Assets. 
