@@ -1,0 +1,37 @@
+The stages are: 
+
+1. Building a basic Entity management layer (EML):
+
+    The EML exposes an interface (graphQL or REST) and 
+    should execute the corresponding actions on Thingsboard (through its REST API or the using the pyargos 
+    package). 
+
+    The interface should allow: 
+    1. Define a new Experiment. 
+    2. Define the devices in the experiment. 
+       * The devices are defined by: 
+                      - name 
+                      - type 
+       * Creation of a single device or a list of devices (with the name <name><id>). 
+    3. Define the assets in the experiment. 
+        * The assets are defined by: 
+                      - name 
+                      - type
+        * Creation of a single asset or a list of assets. 
+    4. Define the TrialSet: 
+        * The trial are defined by: 
+                     - ID 
+                     - begin 
+                     - end 
+         * Add/set other attributes for the trials. 
+    5. Define the trials in the TrialSet. 
+        * The value of the attributes in the trial. 
+        * Define relations between devices/assets in the trial. 
+                  - Relations are directional (to and from and defined by their type).
+                    The type is string.  'Contained' 
+        * Define attributes for device/assets in the trial.  
+                 - Allow recursive setting of attributes in contained devices. 
+       
+                
+        
+
