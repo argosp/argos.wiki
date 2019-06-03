@@ -23,7 +23,7 @@ asset {
 ```
 ## Trial 
 
-The trial template is used to plan which properties will be part of a 
+The trial template is used to plan which properties will be part of the trial instance attributes
 ```
 trialTemplate {
    name: 
