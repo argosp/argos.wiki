@@ -60,7 +60,7 @@ experiment {
   begin: 
   end: 
   trialSet:{
-      name: [ <trial> ] 
+      name: [ <triaTemplatel> ] 
   }
 }
 ```
