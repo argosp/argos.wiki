@@ -22,11 +22,27 @@ asset {
 }
 ```
 ## Trial 
+
+The trial template is used to plan which properties will be part of a 
 ```
-trial {
+trialTemplate {
    name: 
-   begin: 
-   end:
+   begin: date/time
+   end: date/time
+   entities: [
+           name: <device or asset name>
+           properties : {
+                 <property name>:<type>
+           }
+    ]     
+}
+```
+
+```
+trial{
+   name: 
+   begin: date/time
+   end: date/time
    entities: [
            name: <device or asset name>
            properties : {
