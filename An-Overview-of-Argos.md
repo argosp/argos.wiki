@@ -11,7 +11,7 @@ To simplify the management of the devices, they are grouped into logical hierarc
 The logical groups are called assets.
 
 Generally, the life cycle of an experiment has 4 stages: 
-1. **Design**:
+1. **Design**: Stage comprises the following stages: 
 During the design stage the trials are first defined by stating the attributes that characterize each trial, and then by assigning the values of the different attributes to each trial. 
 Finally, the physical deployment of different devices is determined. 
 
