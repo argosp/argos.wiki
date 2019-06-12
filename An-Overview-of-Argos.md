@@ -24,19 +24,19 @@ Generally, the life cycle of an experiment has 4 stages:
          
 2. **Trial setup**:
 
-The setup stage takes place before each trial is executed. During this stage, 
-the devices are deployed in the field. Since the location of the devices 
-might be different than the design stage, it is necessary to update the location 
-of the devices in the trial. 
+    The setup stage takes place before each trial is executed. During this stage, 
+    the devices are deployed in the field. Since the location of the devices 
+    might be different than the design stage, it is necessary to update the location 
+    of the devices in the trial. 
 
 3. **Trial execution** :
 
-During the execution during this stage changes to the 
-  trial, the measurements from the devices are recorded. 
-Some predefined reports are generated during this stage.
+    During the execution during this stage changes to the 
+    trial, the measurements from the devices are recorded. 
+    Some predefined reports are generated during this stage.
 
 4. **Analysis**:
 
-In this stage, the data is analyzed and reports are generated. 
+    In this stage, the data is analyzed and reports are generated. 
 
 
