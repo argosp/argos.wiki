@@ -11,19 +11,23 @@ To simplify the management of the devices, they are grouped into logical hierarc
 The logical groups are called assets.
 
 Generally, the life cycle of an experiment has 4 stages: 
-1. **Design the experiment**: 
+1. **Experiment Design** : 
 
-    Comprises one or more _Trialsets_. Each trial set is defined 
+    An experiment comprises one or more _Trialsets_. Each trial set is defined 
     by the list of properties that define each trial and a list of associated devices. 
  
-    Define the values of the properties of different trials. 
-    Deploy the devices (set up physical locations).     
+    Define the values of the properties of different trials and design 
+    devices deployment (set up physical locations).     
          
 2. **Trial setup**:
+
 The setup stage takes place before each trial is executed. During this stage, 
-the devices are deployed in the field. It is important to note that the deployment might be different than the design due to constrained that were not known during the design stage. 
+the devices are deployed in the field. Since the location of the devices 
+might be different than the design stage, it is necessary to update the location 
+of the devices in the trial. 
 
 3. **Trial execution** :
+
 During the execution during this stage changes to the 
   trial, the measurements from the devices are recorded. 
 Some predefined reports are generated during this stage.
