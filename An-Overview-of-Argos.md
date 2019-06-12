@@ -10,6 +10,9 @@ perform actions (such as initiating release of material).
 To simplify the management of the devices, they are grouped into logical hierarchy. 
 The logical groups are called assets.
 
+This system aims to assist to the design and setup of the trials, 
+keep track on their execution and to analyze them. 
+
 Generally, the life cycle of an experiment has 4 stages: 
 1. **Experiment Design** : 
 
@@ -33,8 +36,7 @@ During the execution during this stage changes to the
 Some predefined reports are generated during this stage.
 
 4. **Analysis**:
+
 In this stage, the data is analyzed and reports are generated. 
 
-This system aims to assist to the design and setup of the trials, 
-keep track on their execution and to analyze them. 
 
