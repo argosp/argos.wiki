@@ -14,7 +14,9 @@ openStreetmap (no translation of the coordinates to local fig coordinates).
 ## Scope 
 
 We wish to develop a widget that will allow: 
-1.
+1. 
+1. 
+1. 
 1.  A
 The goal of this widget is to present the results of the model 
 
