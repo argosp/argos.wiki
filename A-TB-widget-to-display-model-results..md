@@ -38,7 +38,7 @@ self.onInit = function() {
         false, self.ctx);
 
     self.mapleaflet = self.ctx.map.map.map;
-    //self.mapleaflet.panBy([200, 300]);
+    
     self.mapleaflet.setView([32, 34.95], 9);
 
 
@@ -176,4 +176,5 @@ self.actionSources = function() {
 self.onDestroy = function() {}
 ```
 
+The code for the TbMapWidgetV2 is covered in [here](https://github.com/thingsboard/thingsboard/blob/b8516e68a546da9e281c14ace3e990026854ea9b/ui/src/app/widget/lib/map-widget2.js)
 
