@@ -36,6 +36,8 @@ Developing a widget in TB is covered [here](https://thingsboard.io/docs/user-gui
 
 ## Overview on the existing widget 
 
+The current widget assumes that the attributes are a string , each contains a geoJSON. 
+
 ```javascript
 self.onInit = function() {
     self.ctx.map = new TbMapWidgetV2('openstreet-map',
@@ -120,4 +122,16 @@ self.onDestroy = function() {}
 ```
 
 The code for the TbMapWidgetV2 is covered in [here](https://github.com/thingsboard/thingsboard/blob/b8516e68a546da9e281c14ace3e990026854ea9b/ui/src/app/widget/lib/map-widget2.js)
+
+
+
+## Roadmap 
+
+1. The first priority is to modify the current widget to work with image (and apply a transform on 
+the coordinates of each polygon). 
+2. Allow the presentation of different time steps. 
+   This can be done by changing the attribute to hold a list of (time stamp,strings) values. 
+   A slider should allow the user to switch between them. 
+3. Add the option to use the widget as the original widget 
+   and designate one device that will hold the JSON predictions in time. 
 
