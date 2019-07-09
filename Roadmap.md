@@ -8,9 +8,16 @@
     1. Define a new Experiment. 
     2. Define the devices in the experiment. 
        * The devices are defined by: 
-                      - name 
-                      - type 
+         - name 
+         - type 
        * Creation of a single device or a list of devices (with the name <name><id>). 
+       * Define the device attributes. 
+         - Attribute name
+         - Attribute type: string, number or location (longitude, latitude).
+         - Attribute relation: attribute can be device-related or trial-related. 
+               - Device-related: attribute of the device. (there is one value at a time)
+               - Trial-related:  attribute of the (device,trial) pair.   
+         Each device is defined by: 
     3. Define the assets in the experiment. 
         * The assets are defined by: 
                       - name 
