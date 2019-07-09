@@ -14,10 +14,6 @@
        * Define the device attributes. 
          - Attribute name
          - Attribute type: string, number or location (longitude, latitude).
-         - Attribute relation: attribute can be device-related or trial-related. 
-               - Device-related: attribute of the device. (there is one value at a time)
-               - Trial-related:  attribute of the (device,trial) pair.   
-         Each device is defined by: 
     3. Define the assets in the experiment. 
         * The assets are defined by: 
                       - name 
@@ -27,15 +23,24 @@
         * The trial are defined by: 
                      - ID 
                      - begin 
-                     - end 
-         * Add/set other attributes for the trials. 
+                     - end
+       * Define the trial attributes. 
+         - Attribute name
+         - Attribute type: string, number or location (longitude, latitude).
     5. Define the trials in the TrialSet. 
         * The value of the attributes in the trial. 
         * Define relations between devices/assets in the trial. 
                   - Relations are directional (to and from and defined by their type).
                     The type is string.  'Contained' 
-        * Define attributes for device/assets in the trial.  
-                 - Allow recursive setting of attributes in contained devices. 
+        * Define attributes for device/assets in the trial.
+            The attributes are defined by:  
+             - Attribute name
+             - Attribute type: string, number or location (longitude, latitude).
+
+             The values pf the trial-related  device/asset attributes 
+             depends on the (Trial,Device) key. 
+             Allow recursive setting of attributes in contained devices. 
+
     6. Load a trial to Thingsboard: 
         * Set attributes and relations of the trials, devices and assets 
           of the trial
