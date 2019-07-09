@@ -8,6 +8,7 @@
     1. Define a new Experiment. 
     2. Define the devices in the experiment. 
        * The devices are defined by: 
+
                       - name 
                       - type 
        * Creation of a single device or a list of devices (with the name <name><id>). 
