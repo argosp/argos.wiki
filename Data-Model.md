@@ -97,6 +97,7 @@ experiment {
 
 # Example for an instantiation of a datamodel. 
 
+This is the workflow for the design stage. 
 
 ## Experiment 1. 
 
@@ -163,7 +164,7 @@ Define the attributes for each device type:
 
 #### Stage 4: Define the assets. 
      Similar to the devices (stage 2). 
-     Lets assume we have defined one asset called *DeviceGroup*
+     Lets assume we have defined 5 asset called *DeviceGroup1,DeviceGroup2,...*
 #### Stage 5: Define the assets. 
      Similar to  the devices (stage 3). 
     
@@ -181,24 +182,92 @@ Define the attributes for each device type:
 
 Now define the properties for the devices and assets that depend on the trial: 
 ###### MeasuringDevice1
+
   | Property Name | Property type | Notes  |
+  | :-------------         | :-------------| :--------------- |
   | Height        |  float        |        |
   | latitude      | location_x    | Inherited from the trialset parameters. 
   | longitude     | location_y    | Inherited from the trialset parameters. 
 
 ###### MeasuringDevice2
+
   | Property Name | Property type | Notes  |
+  | :-------------         | :-------------| :--------------- |
   | latitude      | location_x    | Inherited from the trialset parameters. 
   | longitude     | location_y    | Inherited from the trialset parameters. 
+
+
+###### Asset DeviceGroup (defined as stage 4). 
+  | Property Name | Property type | Notes  |
+  | :-------------         | :-------------| :--------------- |
+  | latitude      | location_x    | Inherited from the trialset parameters. 
+  | longitude     | location_y    | Inherited from the trialset parameters. 
+
 
 #### Stage 7: Define the trials for Measurements in X
  
   | Trial Name  | Release type  | Quantity | Release point name | release point location | release radius 
   | :---------- | :----------   | :-----   | :--------          | :--------              | :--------| 
   |   Trial1    | Instantaneous | 5        | A                  |  (32,33)               | 0.6
-  |   Trial1    | Continuous    | 12       | A                  |  (32,33)               | 0.6
-  |   Trial1    | Instantaneous | 5        | B                  |  (33,34)               | 0.6
-  |   Trial1    | Instantaneous | 5        | B                  |  (33,34)               | 0.6
+  |   Trial2    | Continuous    | 12       | A                  |  (32,33)               | 0.6
+  |   Trial3    | Instantaneous | 5        | B                  |  (33,34)               | 0.6
+  |   Trial4    | Instantaneous | 5        | B                  |  (33,34)               | 0.6
+
+Now we should define the trial-dependent properties of each device. 
+However, since it is a lot of work we first define the 
+relations per trial. 
+
+| Trial Name  | Asset             | Contains | 
+| :---------- | :----------       | :-----
+|   Trial1    | DeviceGroup1      | Measure1,Measure2,Pretty1
+|   Trial1    | DeviceGroup2      | Measure3,Measure4,Pretty2
+|   Trial1    | DeviceGroup3      | Measure5,Measure6,Pretty3
+|   Trial1    | DeviceGroup4      | Measure7,Measure8,Pretty4
+|   Trial1    | DeviceGroup5      | Measure9,Pretty5
+
+Now we can set the locations of the assets 
+(and they will determine the locations of the devices inside them). 
+
+Generally, it should be possible to clone an attribute from a father to all the 
+devices it contains. 
+
+| Trial Name  | Asset             | location | 
+| :---------- | :----------       | :-----
+|   Trial1    | DeviceGroup1      | (x,y)
+|   Trial1    | DeviceGroup2      | (x1,y1)
+|   Trial1    | DeviceGroup3      | (x2,y2)
+|   Trial1    | DeviceGroup4      | (x3,y3)
+|   Trial1    | DeviceGroup5      | (x4,y5)
+|   Trial1    | Measure10         | (x5,y6)
+
+Now we should set the properties of the devices/assets in each trial 
+
+##### For MeasuringDevice1:
+
+| Trial Name  | Device Name    | Height
+| :---------- | :----------    | :-----
+|   Trial1    | Measure1       | 1
+|   Trial1    | Measure2       | 4.5
+|   Trial1    | .       | 2
+|   Trial1    | .       | 44
+|   Trial1    | Pretty1       | 12
+|   Trial1    | Pretty2       | 12
+|      .      |   .     |
+|      .      |   .     |
+
+##### For MeasuringDevice2:
+
+| Trial Name  | Device Name    | Height
+| :---------- | :----------    | :-----
+|   Trial1    | Measure10      | 1
+
+**Note** 
+Because it is a lot of work to setup one trial, it should be possible 
+to clone trials and to set values to properties be grouping in the GUI
+
+**Note** 
+In the execution stage, it is possible to change the relations and attributes of the devices 
+and the assets. 
 
 
 
