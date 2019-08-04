@@ -95,3 +95,25 @@ experiment {
   }
 }
 ```
+
+# Example for an instantiation of a datamodel. 
+
+## Experiment 1. 
+
+### Trial set 1
+
+{| class="wikitable"
+|+ Caption: Trialset 1
+|-
+! h1
+! h2 
+! h3
+|-
+| 1
+| 2
+| 3
+|-
+|}
+
+
+
