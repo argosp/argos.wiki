@@ -5,5 +5,5 @@
 - [Devices list](https://www.figma.com/proto/geXydxTnUDwpnqmVDhOri3/Argos?scaling=min-zoom&node-id=10%3A811)
 
 ### Trials
-- [Trials list](https://www.figma.com/proto/geXydxTnUDwpnqmVDhOri3/Argos?scaling=min-zoom&node-id=42%3A1110)
+- [Trialset list](https://www.figma.com/proto/geXydxTnUDwpnqmVDhOri3/Argos?scaling=min-zoom&node-id=42%3A1110)
 - [Add trialset](https://www.figma.com/proto/geXydxTnUDwpnqmVDhOri3/Argos?scaling=min-zoom&node-id=42%3A1767)
