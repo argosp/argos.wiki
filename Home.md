@@ -1,6 +1,7 @@
 ## Welcome to Argos
 
 * [[An Overview of Argos]]
+* [[Design]]
 * [Argos components](Argos-Components)
 * Technology
   * Real Time Layer - thingsboard
