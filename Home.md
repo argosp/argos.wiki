@@ -2,7 +2,7 @@
 
 * [[An Overview of Argos]]
 * [[Design]]
-* [[Repository structure]]
+* [[How to start development]]
 * [Argos components](Argos-Components)
 * Technology
   * Real Time Layer - thingsboard
