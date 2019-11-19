@@ -2,8 +2,9 @@
 
 Devices query
 
-```{
-  devices(experimentId: "5db1671babba6ca233b69883", deviceTypeKey: "4d1ec9e2-6a28-49d9-aa09-10a7d65e5733") {
+```
+{
+devices(experimentId: "5db1671babba6ca233b69883", deviceTypeKey: "4d1ec9e2-6a28-49d9-aa09-10a7d65e5733") {
     id
     key
     name
