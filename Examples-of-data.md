@@ -17,10 +17,47 @@ devices(experimentId: "5db1671babba6ca233b69883", deviceTypeKey: "4d1ec9e2-6a28-
 ```
 
 Received devices
-
 ```
-{"data":{"devices":[{"id":"345345","key":"5db1671babba6ca233b69883_1573905484973","name":"345345","properties":[{"key":"619afb54-35c5-4844-9910-4261ca9fc77a","val":"45345"}]},{"id":"AAAAAAAA","key":"5db1671babba6ca233b69883_1573905452774","name":"AAAAAAAAAAAA","properties":[{"key":"619afb54-35c5-4844-9910-4261ca9fc77a","val":"AAAAAAAAAAAAA"}]},{"id":"123123","key":"5db1671babba6ca233b69883_1573905490653","name":"123123","properties":[{"key":"619afb54-35c5-4844-9910-4261ca9fc77a","val":"123123"}]}]}}
-````
+{ 
+   "data":{ 
+      "devices":[ 
+         { 
+            "id":"345345",
+            "key":"5db1671babba6ca233b69883_1573905484973",
+            "name":"345345",
+            "properties":[ 
+               { 
+                  "key":"619afb54-35c5-4844-9910-4261ca9fc77a",
+                  "val":"45345"
+               }
+            ]
+         },
+         { 
+            "id":"AAAAAAAA",
+            "key":"5db1671babba6ca233b69883_1573905452774",
+            "name":"AAAAAAAAAAAA",
+            "properties":[ 
+               { 
+                  "key":"619afb54-35c5-4844-9910-4261ca9fc77a",
+                  "val":"AAAAAAAAAAAAA"
+               }
+            ]
+         },
+         { 
+            "id":"123123",
+            "key":"5db1671babba6ca233b69883_1573905490653",
+            "name":"123123",
+            "properties":[ 
+               { 
+                  "key":"619afb54-35c5-4844-9910-4261ca9fc77a",
+                  "val":"123123"
+               }
+            ]
+         }
+      ]
+   }
+}
+```
 
 **2. Example of received trials by "trials" graphQL query from the server:**
 
